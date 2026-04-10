@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenGlam</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+	  font-family: 'Segoe UI', sans-serif;
+	  background-color: #ffe4e6; /* rosa chiaro */
+	}
+    .hero {
+      background-image: url('sfondo1.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.3);
+    }
+    .hero h1 {
+      position: relative;
+      font-size: 3rem;
+      z-index: 1;
+    }
+    .product-img {
+      height: 220px;
+      object-fit: cover;
+    }
+    footer {
+      background-color: #f8f9fa;
+      padding: 20px 0;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">GreenGlam</a>
+      <div class="collapse navbar-collapse show">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#prodotti">Prodotti</a></li>
+          <li class="nav-item"><a class="nav-link" href="#chi-siamo">Chi siamo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contatti">Contatti</a></li>
+		  <li class="nav-item"><a class="nav-link" href="#fidelity">Carta fedeltà</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Prenditi cura di te e scopri la tua bellezza naturale</h1>
+  </section>
+
+  <!-- Prodotti -->
+  <section id="prodotti" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">I nostri prodotti</h2>
+      <div class="row">
+	  <h3>Makeup</h3>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="fondotinta.jpg" class="card-img-top product-img" alt="Fondotinta">
+            <div class="card-body">
+              <h5 class="card-title">Fondotinta Naturale</h5>
+              <p class="card-text">Uniforma il tono della pelle con una finitura leggera e luminosa.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="correttore1.jpg" class="card-img-top product-img" alt="Correttore">
+            <div class="card-body">
+              <h5 class="card-title">Correttore super coprente</h5>
+              <p class="card-text">Il correttore perfetto per una pelle impeccabile: copre ogni imperfezione con leggerezza, lasciando il viso luminoso e naturale.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="rossetto2.jpg" class="card-img-top product-img" alt="Rossetto">
+            <div class="card-body">
+              <h5 class="card-title">Rossetto Elegante</h5>
+              <p class="card-text">Colori intensi per labbra irresistibili e una lunga durata.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="matite.jpg" class="card-img-top product-img" alt="Matita Labbra">
+            <div class="card-body">
+              <h5 class="card-title">Matita labbra</h5>
+              <p class="card-text">Definisci il tuo sorriso con precisione: le nostre matite labbra esaltano la tua bellezza, un tratto alla volta.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="palette.jpg" class="card-img-top product-img" alt="Ombretti">
+            <div class="card-body">
+              <h5 class="card-title">Palette Ombretti</h5>
+              <p class="card-text">Toni versatili per creare ogni tipo di look, dal giorno alla sera.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="mascara.jpg" class="card-img-top product-img" alt="Mascara">
+            <div class="card-body">
+              <h5 class="card-title">Mascara Irresistibile</h5>
+              <p class="card-text">Sguardo profondo, ciglia infinite: il tuo alleato per uno charme irresistibile.</p>
+            </div>
+          </div>
+        </div>
+		<h3>Skincare</h3>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="struccante.jpg" class="card-img-top product-img" alt="Struccante">
+            <div class="card-body">
+              <h5 class="card-title">Struccante viso</h5>
+              <p class="card-text">Dona respiro alla tua pelle: il nostro struccante elimina ogni traccia di trucco, lasciando solo freschezza e purezza.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="contornoocchi.jpg" class="card-img-top product-img" alt="Contorno occhi">
+            <div class="card-body">
+              <h5 class="card-title">Contorno occhi</h5>
+              <p class="card-text">Sguardo luminoso, rughe in ombra: il nostro contorno occhi rivela la tua bellezza più fresca, ogni giorno.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="cremaviso1.jpg" class="card-img-top product-img" alt="Crema viso">
+            <div class="card-body">
+              <h5 class="card-title">Crema viso</h5>
+              <p class="card-text">Nutrimento profondo, luminosità naturale: la tua pelle merita il meglio, ogni giorno.</p>
+            </div>
+          </div>
+        </div>
+		<h3>Cura del corpo</h3>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="cremacorpo.jpg" class="card-img-top product-img" alt="Crema corpo">
+            <div class="card-body">
+              <h5 class="card-title">Crema corpo</h5>
+              <p class="card-text">Avvolgi la tua pelle in una carezza: la nostra crema corpo idrata, nutre e lascia una morbidezza che dura tutto il giorno.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="scrub.jpg" class="card-img-top product-img" alt="Scrub">
+            <div class="card-body">
+              <h5 class="card-title">Scrub corpo</h5>
+              <p class="card-text">Rinnova la tua pelle, risveglia i tuoi sensi: il nostro scrub corpo elimina le impurità e rivela una pelle liscia, luminosa e vellutata.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="bagnoschiuma.jpg" class="card-img-top product-img" alt="Bagnoschiuma">
+            <div class="card-body">
+              <h5 class="card-title">Bagnoschiuma</h5>
+              <p class="card-text">Trasforma ogni doccia in un momento di benessere: il nostro bagnoschiuma deterge delicatamente e avvolge la pelle in una nuvola di profumo.</p>
+            </div>
+          </div>
+        </div>
+		<h3>Cura dei capelli</h3>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="shampoo.jpg" class="card-img-top product-img" alt="Shampoo">
+            <div class="card-body">
+              <h5 class="card-title">Shampoo</h5>
+              <p class="card-text">Dona nuova vita ai tuoi capelli: il nostro shampoo deterge con delicatezza e restituisce forza, lucentezza e leggerezza ad ogni lavaggio.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="shampoo1.jpg" class="card-img-top product-img" alt="Balsamo">
+            <div class="card-body">
+              <h5 class="card-title">Balsamo</h5>
+              <p class="card-text">Capelli morbidi, setosi e senza nodi: il nostro balsamo nutre in profondità e li rende irresistibilmente pettinabili.</p>
+            </div>
+          </div>
+        </div>
+		<div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="maschera1.jpg" class="card-img-top product-img" alt="Maschera">
+            <div class="card-body">
+              <h5 class="card-title">Maschera capelli</h5>
+              <p class="card-text">Rigenera i tuoi capelli in un solo gesto: la nostra maschera nutre, ripara e dona nuova vita a ogni ciocca.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+	<section id="fidelity" class="py-5 bg-light">
+	  <div class="container">
+		<h2 class="text-center mb-4">Richiedi la tua Carta Fedeltà</h2>
+		<div class="row justify-content-center">
+		  <div class="col-md-6">
+			<form method="post" action="conferma_registrazione.html">
+			  <div class="mb-3">
+				<label for="nome" class="form-label">Nome</label>
+				<input type="text" class="form-control" id="nome" name="nome" required>
+			  </div>
+			  <div class="mb-3">
+				<label for="cognome" class="form-label">Cognome</label>
+				<input type="text" class="form-control" id="cognome" name="cognome" required>
+			  </div>
+			  <div class="mb-3">
+				<label for="email" class="form-label">Email</label>
+				<input type="email" class="form-control" id="email" name="email" required>
+			  </div>
+			  <div class="mb-3 form-check">
+				<input type="checkbox" class="form-check-input" id="privacy" required>
+				<label class="form-check-label" for="privacy">Accetto l'informativa sulla privacy</label>
+			  </div>
+			  <button type="submit" class="btn w-100" style="background-color: #e83e8c; color: white;">Registrati</button>
+
+			</form>
+		  </div>
+		</div>
+	  </div>
+	</section>
+
+  <!-- Chi siamo -->
+  <section id="chi-siamo" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Chi siamo</h2>
+      <p class="text-center">Makeup Cardone è un brand italiano dedicato alla bellezza naturale. Crediamo che ogni volto racconti una storia e i nostri prodotti sono pensati per esaltarla, con ingredienti di qualità e piena efficacia.</p>
+    </div>
+  </section>
+
+  <!-- Contatti -->
+  <section id="contatti" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contattaci</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <p>Email: <strong>info@makeupCardone.it</strong></p>
+          <p>Telefono: <strong>+39 123 456 7890</strong></p>
+          <p>Indirizzo: <strong>Via della Bellezza 10, Milano</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Makeup Cardone. Tutti i diritti riservati.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
